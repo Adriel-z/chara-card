@@ -1,0 +1,212 @@
+[
+	{
+		"name": "艾尔尼亚",
+		"roman": "Ernia",
+		"abbr2": "ER",
+		"abbr3": "ERN",
+		"code3": 101
+	},
+	{
+		"name": "亚兰德",
+		"roman": "Aland",
+		"abbr2": "AL",
+		"abbr3": "ALD",
+		"code3": 102
+	},
+	{
+		"name": "诺瓦提斯",
+		"roman": "Novatis",
+		"abbr2": "NV",
+		"abbr3": "NVT",
+		"code3": 103
+	},
+	{
+		"name": "幻海诸岛",
+		"roman": "Phantsea",
+		"abbr2": "PH",
+		"abbr3": "PHS",
+		"code3": 104
+	},
+	{
+		"name": "机械域",
+		"roman": "Mechania",
+		"abbr2": "MC",
+		"abbr3": "MCN",
+		"code3": 105
+	},
+	{
+		"name": "龙脊山脉",
+		"roman": "Dragspine",
+		"abbr2": "DG",
+		"abbr3": "DGS",
+		"code3": 106
+	},
+	{
+		"name": "永夜之森",
+		"roman": "Nocturn Forest",
+		"abbr2": "NF",
+		"abbr3": "NCF",
+		"code3": 107
+	},
+	{
+		"name": "浮空学院都市",
+		"roman": "Skyhold",
+		"abbr2": "SK",
+		"abbr3": "SKH",
+		"code3": 108
+	},
+	{
+		"name": "深渊回廊",
+		"roman": "Abyss Corridor",
+		"abbr2": "AB",
+		"abbr3": "ABS",
+		"code3": 109
+	},
+	{
+		"name": "镜界",
+		"roman": "Mirroria",
+		"abbr2": "MR",
+		"abbr3": "MRA",
+		"code3": 110
+	},
+	{
+		"name": "时之沙海",
+		"roman": "Sandglass",
+		"abbr2": "SG",
+		"abbr3": "SGS",
+		"code3": 111
+	},
+	{
+		"name": "白银圣国",
+		"roman": "Argentia",
+		"abbr2": "AG",
+		"abbr3": "AGT",
+		"code3": 112
+	},
+	{
+		"name": "红莲帝国",
+		"roman": "Ignisia",
+		"abbr2": "IG",
+		"abbr3": "IGN",
+		"code3": 113
+	},
+	{
+		"name": "翡翠联邦",
+		"roman": "Emeraldia",
+		"abbr2": "EM",
+		"abbr3": "EMD",
+		"code3": 114
+	},
+	{
+		"name": "苍蓝公国",
+		"roman": "Azurea",
+		"abbr2": "AZ",
+		"abbr3": "AZR",
+		"code3": 115
+	},
+	{
+		"name": "黑铁同盟",
+		"roman": "Ferrum",
+		"abbr2": "FR",
+		"abbr3": "FRM",
+		"code3": 116
+	},
+	{
+		"name": "雪原诸部",
+		"roman": "Snowmark",
+		"abbr2": "SM",
+		"abbr3": "SMK",
+		"code3": 117
+	},
+	{
+		"name": "雾隐山国",
+		"roman": "Kirigakure",
+		"abbr2": "KG",
+		"abbr3": "KGK",
+		"code3": 118
+	},
+	{
+		"name": "星屑群岛",
+		"roman": "Stardust Isles",
+		"abbr2": "SD",
+		"abbr3": "SDS",
+		"code3": 119
+	},
+	{
+		"name": "万书之城",
+		"roman": "Bibliopolis",
+		"abbr2": "BP",
+		"abbr3": "BPP",
+		"code3": 120
+	},
+	{
+		"name": "炼金共和国",
+		"roman": "Alchemia",
+		"abbr2": "AC",
+		"abbr3": "ACM",
+		"code3": 121
+	},
+	{
+		"name": "灵峰修道国",
+		"roman": "Spiritpeak",
+		"abbr2": "SP",
+		"abbr3": "SPK",
+		"code3": 122
+	},
+	{
+		"name": "亡者之谷",
+		"roman": "Necrovalley",
+		"abbr2": "NC",
+		"abbr3": "NCV",
+		"code3": 123
+	},
+	{
+		"name": "花之都",
+		"roman": "Florence",
+		"abbr2": "FL",
+		"abbr3": "FLO",
+		"code3": 124
+	},
+	{
+		"name": "蒸汽海岸",
+		"roman": "Steamcoast",
+		"abbr2": "SC",
+		"abbr3": "SCT",
+		"code3": 125
+	},
+	{
+		"name": "月面都市",
+		"roman": "Lunaport",
+		"abbr2": "LP",
+		"abbr3": "LPT",
+		"code3": 126
+	},
+	{
+		"name": "雷云要塞",
+		"roman": "Thunderhold",
+		"abbr2": "TH",
+		"abbr3": "THD",
+		"code3": 127
+	},
+	{
+		"name": "静语森林",
+		"roman": "Whisperwood",
+		"abbr2": "WW",
+		"abbr3": "WWD",
+		"code3": 128
+	},
+	{
+		"name": "赤砂王国",
+		"roman": "Redune",
+		"abbr2": "RD",
+		"abbr3": "RDN",
+		"code3": 129
+	},
+	{
+		"name": "白鲸海域",
+		"roman": "Whitewhale",
+		"abbr2": "WW2",
+		"abbr3": "WWH",
+		"code3": 130
+	}
+]

@@ -1,0 +1,10 @@
+# 运行依赖（现代化：不再锁定 python3.7 时代的旧版本，Python >= 3.10）
+numpy>=1.26
+pillow>=10.0
+opencv-python>=4.8
+
+# 打包工具
+pyinstaller>=6.0
+
+# 测试
+pytest>=8.0

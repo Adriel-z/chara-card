@@ -1,0 +1,431 @@
+[
+	{
+		"code": "110000",
+		"name": "艾尔尼亚大陆",
+		"fullName": "艾尔尼亚大陆",
+		"type": 1,
+		"child": [
+			{
+				"code": "110100",
+				"parentCode": "110000",
+				"name": "星见市",
+				"fullName": "艾尔尼亚大陆星见市",
+				"type": 2,
+				"child": [
+					{
+						"code": "110101",
+						"parentCode": "110100",
+						"name": "月读区",
+						"fullName": "星见市月读区",
+						"type": 3
+					},
+					{
+						"code": "110102",
+						"parentCode": "110100",
+						"name": "苍岚区",
+						"fullName": "星见市苍岚区",
+						"type": 3
+					},
+					{
+						"code": "110103",
+						"parentCode": "110100",
+						"name": "白鹭区",
+						"fullName": "星见市白鹭区",
+						"type": 3
+					},
+					{
+						"code": "110104",
+						"parentCode": "110100",
+						"name": "时计坂",
+						"fullName": "星见市时计坂",
+						"type": 3
+					}
+				]
+			},
+			{
+				"code": "110200",
+				"parentCode": "110000",
+				"name": "空遥市",
+				"fullName": "艾尔尼亚大陆空遥市",
+				"type": 2,
+				"child": [
+					{
+						"code": "110201",
+						"parentCode": "110200",
+						"name": "云雀区",
+						"fullName": "空遥市云雀区",
+						"type": 3
+					},
+					{
+						"code": "110202",
+						"parentCode": "110200",
+						"name": "铃兰区",
+						"fullName": "空遥市铃兰区",
+						"type": 3
+					},
+					{
+						"code": "110203",
+						"parentCode": "110200",
+						"name": "高塔区",
+						"fullName": "空遥市高塔区",
+						"type": 3
+					}
+				]
+			}
+		]
+	},
+	{
+		"code": "120000",
+		"name": "亚兰德大陆",
+		"fullName": "亚兰德大陆",
+		"type": 1,
+		"child": [
+			{
+				"code": "120100",
+				"parentCode": "120000",
+				"name": "苍梧市",
+				"fullName": "亚兰德大陆苍梧市",
+				"type": 2,
+				"child": [
+					{
+						"code": "120101",
+						"parentCode": "120100",
+						"name": "青枫区",
+						"fullName": "苍梧市青枫区",
+						"type": 3
+					},
+					{
+						"code": "120102",
+						"parentCode": "120100",
+						"name": "墨羽区",
+						"fullName": "苍梧市墨羽区",
+						"type": 3
+					},
+					{
+						"code": "120103",
+						"parentCode": "120100",
+						"name": "长风区",
+						"fullName": "苍梧市长风区",
+						"type": 3
+					}
+				]
+			},
+			{
+				"code": "120200",
+				"parentCode": "120000",
+				"name": "白银市",
+				"fullName": "亚兰德大陆白银市",
+				"type": 2,
+				"child": [
+					{
+						"code": "120201",
+						"parentCode": "120200",
+						"name": "霜华区",
+						"fullName": "白银市霜华区",
+						"type": 3
+					},
+					{
+						"code": "120202",
+						"parentCode": "120200",
+						"name": "钟楼区",
+						"fullName": "白银市钟楼区",
+						"type": 3
+					},
+					{
+						"code": "120203",
+						"parentCode": "120200",
+						"name": "铁砧区",
+						"fullName": "白银市铁砧区",
+						"type": 3
+					},
+					{
+						"code": "120204",
+						"parentCode": "120200",
+						"name": "旧港区",
+						"fullName": "白银市旧港区",
+						"type": 3
+					}
+				]
+			}
+		]
+	},
+	{
+		"code": "130000",
+		"name": "诺瓦大陆",
+		"fullName": "诺瓦大陆",
+		"type": 1,
+		"child": [
+			{
+				"code": "130100",
+				"parentCode": "130000",
+				"name": "黎明城",
+				"fullName": "诺瓦大陆黎明城",
+				"type": 2,
+				"child": [
+					{
+						"code": "130101",
+						"parentCode": "130100",
+						"name": "晨曦区",
+						"fullName": "黎明城晨曦区",
+						"type": 3
+					},
+					{
+						"code": "130102",
+						"parentCode": "130100",
+						"name": "辉光区",
+						"fullName": "黎明城辉光区",
+						"type": 3
+					},
+					{
+						"code": "130103",
+						"parentCode": "130100",
+						"name": "圣钟区",
+						"fullName": "黎明城圣钟区",
+						"type": 3
+					}
+				]
+			},
+			{
+				"code": "130200",
+				"parentCode": "130000",
+				"name": "暮色城",
+				"fullName": "诺瓦大陆暮色城",
+				"type": 2,
+				"child": [
+					{
+						"code": "130201",
+						"parentCode": "130200",
+						"name": "薄暮区",
+						"fullName": "暮色城薄暮区",
+						"type": 3
+					},
+					{
+						"code": "130202",
+						"parentCode": "130200",
+						"name": "灯影区",
+						"fullName": "暮色城灯影区",
+						"type": 3
+					},
+					{
+						"code": "130203",
+						"parentCode": "130200",
+						"name": "静水区",
+						"fullName": "暮色城静水区",
+						"type": 3
+					}
+				]
+			}
+		]
+	},
+	{
+		"code": "140000",
+		"name": "幻海群岛",
+		"fullName": "幻海群岛",
+		"type": 1,
+		"child": [
+			{
+				"code": "140100",
+				"parentCode": "140000",
+				"name": "潮汐港",
+				"fullName": "幻海群岛潮汐港",
+				"type": 2,
+				"child": [
+					{
+						"code": "140101",
+						"parentCode": "140100",
+						"name": "白帆区",
+						"fullName": "潮汐港白帆区",
+						"type": 3
+					},
+					{
+						"code": "140102",
+						"parentCode": "140100",
+						"name": "珊瑚区",
+						"fullName": "潮汐港珊瑚区",
+						"type": 3
+					},
+					{
+						"code": "140103",
+						"parentCode": "140100",
+						"name": "海雾区",
+						"fullName": "潮汐港海雾区",
+						"type": 3
+					}
+				]
+			},
+			{
+				"code": "140200",
+				"parentCode": "140000",
+				"name": "珊瑚都",
+				"fullName": "幻海群岛珊瑚都",
+				"type": 2,
+				"child": [
+					{
+						"code": "140201",
+						"parentCode": "140200",
+						"name": "浅滩区",
+						"fullName": "珊瑚都浅滩区",
+						"type": 3
+					},
+					{
+						"code": "140202",
+						"parentCode": "140200",
+						"name": "贝壳区",
+						"fullName": "珊瑚都贝壳区",
+						"type": 3
+					},
+					{
+						"code": "140203",
+						"parentCode": "140200",
+						"name": "灯塔区",
+						"fullName": "珊瑚都灯塔区",
+						"type": 3
+					}
+				]
+			}
+		]
+	},
+	{
+		"code": "150000",
+		"name": "机械域",
+		"fullName": "机械域",
+		"type": 1,
+		"child": [
+			{
+				"code": "150100",
+				"parentCode": "150000",
+				"name": "齿轮城",
+				"fullName": "机械域齿轮城",
+				"type": 2,
+				"child": [
+					{
+						"code": "150101",
+						"parentCode": "150100",
+						"name": "蒸汽区",
+						"fullName": "齿轮城蒸汽区",
+						"type": 3
+					},
+					{
+						"code": "150102",
+						"parentCode": "150100",
+						"name": "黄铜区",
+						"fullName": "齿轮城黄铜区",
+						"type": 3
+					},
+					{
+						"code": "150103",
+						"parentCode": "150100",
+						"name": "活塞区",
+						"fullName": "齿轮城活塞区",
+						"type": 3
+					}
+				]
+			},
+			{
+				"code": "150200",
+				"parentCode": "150000",
+				"name": "数据塔",
+				"fullName": "机械域数据塔",
+				"type": 2,
+				"child": [
+					{
+						"code": "150201",
+						"parentCode": "150200",
+						"name": "上层区",
+						"fullName": "数据塔上层区",
+						"type": 3
+					},
+					{
+						"code": "150202",
+						"parentCode": "150200",
+						"name": "中层区",
+						"fullName": "数据塔中层区",
+						"type": 3
+					},
+					{
+						"code": "150203",
+						"parentCode": "150200",
+						"name": "下层区",
+						"fullName": "数据塔下层区",
+						"type": 3
+					},
+					{
+						"code": "150204",
+						"parentCode": "150200",
+						"name": "灰色区",
+						"fullName": "数据塔灰色区",
+						"type": 3
+					}
+				]
+			}
+		]
+	},
+	{
+		"code": "160000",
+		"name": "龙脊山脉",
+		"fullName": "龙脊山脉",
+		"type": 1,
+		"child": [
+			{
+				"code": "160100",
+				"parentCode": "160000",
+				"name": "云顶关",
+				"fullName": "龙脊山脉云顶关",
+				"type": 2,
+				"child": [
+					{
+						"code": "160101",
+						"parentCode": "160100",
+						"name": "龙骨坡",
+						"fullName": "云顶关龙骨坡",
+						"type": 3
+					},
+					{
+						"code": "160102",
+						"parentCode": "160100",
+						"name": "风啸台",
+						"fullName": "云顶关风啸台",
+						"type": 3
+					},
+					{
+						"code": "160103",
+						"parentCode": "160100",
+						"name": "雪线营",
+						"fullName": "云顶关雪线营",
+						"type": 3
+					}
+				]
+			},
+			{
+				"code": "160200",
+				"parentCode": "160000",
+				"name": "焰心城",
+				"fullName": "龙脊山脉焰心城",
+				"type": 2,
+				"child": [
+					{
+						"code": "160201",
+						"parentCode": "160200",
+						"name": "熔炉区",
+						"fullName": "焰心城熔炉区",
+						"type": 3
+					},
+					{
+						"code": "160202",
+						"parentCode": "160200",
+						"name": "赤岩区",
+						"fullName": "焰心城赤岩区",
+						"type": 3
+					},
+					{
+						"code": "160203",
+						"parentCode": "160200",
+						"name": "灰烬区",
+						"fullName": "焰心城灰烬区",
+						"type": 3
+					}
+				]
+			}
+		]
+	}
+]
