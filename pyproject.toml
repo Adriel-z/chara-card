@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chara_card"
+version = "1.1.0"
+description = "二次元角色设定卡生成器（角色设定卡 / 异世界来客证，均为虚构设定）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0" }
+dependencies = [
+    # 现代化：使用当前仍在维护的大版本，不再锁死 python3.7 时代的旧版本
+    "numpy>=1.26",
+    "pillow>=10.0",
+    "opencv-python-headless>=4.8",
+]
+
+# 原来的 [project.scripts] 里写的是 `olmes = "main:main"`：
+# 名字与项目无关，而且 main.py 里根本没有 main() 函数，
+# 安装后会生成一个一运行就报 ImportError 的命令行入口，因此移除。
+
+[project.optional-dependencies]
+# 打包工具（Nuitka 只用于构建，不应作为运行时依赖）
+build = ["nuitka>=2.4"]
+test = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+# 让测试可以直接 import idcard_generator / utils（仓库根目录加入 sys.path）
+pythonpath = ["."]
+
+[tool.setuptools.packages.find]
+include = ["chara_card*", "utils*"]
+exclude = ["result", "temp", "docs", "build", "assets*", "out", "tests*", "script*"]
+
+# Nuitka 的实际构建方式见 script/build-*.bat
