@@ -306,3 +306,8 @@ pyinstaller --windowed --clean --noconfirm --onefile -i raw/img/logo.ico --add-d
 - 配套的 Tauri 版：https://github.com/Adriel-z/chara-card-tauri
 
 > 说明：上游仓库未附带许可证文件（默认保留所有权利）。本仓库目前仅用于学习与同人创作，如需商用请先取得原作者授权。
+
+## 下载与镜像
+
+- **下载（Windows 免安装 exe）**：https://github.com/Adriel-z/chara-card/releases
+- **Gitee 镜像**：https://gitee.com/takiet/chara-card

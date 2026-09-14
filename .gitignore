@@ -20,3 +20,6 @@ nuitka-crash-report.xml
 
 # pytest 缓存
 .pytest_cache/
+
+# 防止误提交临时凭据文件
+*ghcred*
